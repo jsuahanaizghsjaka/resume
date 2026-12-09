@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Актан Чиркешов — Fullstack-разработчик (Junior)</title>
+<meta name="claude:search" content="Резюме junior fullstack-разработчика на JavaScript в три колонки на синем фоне с сеткой и вращающейся сферой. Контакты, о себе, сильные стороны, проекты Disbit, UNIT, Khilios VPN и Aporia, образование, навыки, ИИ-инструменты и языки. Похоже на одностраничное CV.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:linear-gradient(135deg,#1a237e 0%,#0d1642 100%);min-height:100vh;display:flex;justify-content:center;align-items:flex-start;padding:20px}
+a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
+a:hover{border-bottom-color:#fff}
+.resume{width:100%;max-width:960px;background:linear-gradient(135deg,#1e3a8a 0%,#1e40af 50%,#1e3a8a 100%);border-radius:8px;padding:50px 40px;position:relative;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4);color:#fff}
+.resume::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:30px 30px;pointer-events:none;z-index:1}
+.sphere{position:absolute;top:40px;left:40px;width:180px;height:180px;z-index:2}
+.sphere svg{width:100%;height:100%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sphere g{animation:spin 20s linear infinite;transform-origin:center}
+@media (prefers-reduced-motion:reduce){.sphere g{animation:none}}
+.header{position:relative;z-index:2;margin-left:220px;margin-bottom:40px;min-height:140px}
+.header h1{font-size:40px;font-weight:700;line-height:1.15;text-shadow:2px 2px 4px rgba(0,0,0,.3)}
+.header .role{display:block;font-size:26px;font-weight:600;margin-top:6px;color:rgba(255,255,255,.92)}
+.header .meta{margin-top:12px;font-size:12px;letter-spacing:.5px;color:rgba(255,255,255,.75)}
+.grid{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:30px;position:relative;z-index:2}
+.section{margin-bottom:30px}
+.sh{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:8px;margin-bottom:16px}
+.st{font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.9)}
+.sn{font-size:14px;font-weight:700;color:rgba(255,255,255,.7)}
+.contacts{list-style:none}
+.contacts li{margin-bottom:10px;font-size:11.5px;letter-spacing:.4px;color:rgba(255,255,255,.88);word-break:break-word}
+.contacts .todo{color:#fde68a}
+.text{font-size:11.5px;line-height:1.65;color:rgba(255,255,255,.82)}
+.list{list-style:none}
+.list li{font-size:11.5px;line-height:1.55;color:rgba(255,255,255,.82);padding-left:12px;position:relative;margin-bottom:7px}
+.list li::before{content:'';position:absolute;left:0;top:7px;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.6)}
+.item{margin-bottom:24px}
+.date{font-size:11px;color:rgba(255,255,255,.6);margin-bottom:4px}
+.company{font-size:16px;font-weight:600;margin-bottom:2px}
+.company small{font-size:11px;font-weight:500;color:rgba(255,255,255,.6);margin-left:6px}
+.link{font-size:11px;color:rgba(255,255,255,.75);margin-bottom:8px;display:inline-block}
+.tag{display:inline-block;font-size:10px;letter-spacing:.5px;text-transform:uppercase;padding:2px 7px;border:1px solid rgba(255,255,255,.35);border-radius:3px;margin-left:6px;vertical-align:2px;color:rgba(255,255,255,.85)}
+.tag.live{border-color:#86efac;color:#bbf7d0}
+.tag.pause{border-color:#fde68a;color:#fef3c7}
+.tag.closed{border-color:rgba(255,255,255,.3);color:rgba(255,255,255,.6)}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px}
+.skill{font-size:11.5px;color:rgba(255,255,255,.88);padding:3px 0}
+.lang{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.lang span:first-child{font-size:12px;color:rgba(255,255,255,.85)}
+.lang span:last-child{font-size:11.5px;font-weight:600;text-align:right}
+.edu-school{font-size:14px;font-weight:600;margin-bottom:3px}
+.edu-degree{font-size:11.5px;color:rgba(255,255,255,.75);line-height:1.5}
+@media (max-width:820px){
+ .resume{padding:30px 20px}
+ .sphere{position:relative;top:0;left:50%;transform:translateX(-50%);width:120px;height:120px;margin-bottom:20px}
+ .header{margin-left:0;text-align:center;min-height:0}
+ .header h1{font-size:30px}.header .role{font-size:20px}
+ .grid{grid-template-columns:1fr}
+}
+@media print{
+ body{background:#1e3a8a;padding:0}
+ .resume{box-shadow:none;border-radius:0;max-width:none}
+ .sphere g{animation:none}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<main class="resume">
+
+ <div class="sphere" aria-hidden="true">
+  <svg viewBox="0 0 200 200"><g>
+   <circle cx="100" cy="100" r="90" fill="none" stroke="rgba(255,255,255,0.3)"/>
+   <ellipse cx="100" cy="100" rx="90" ry="30" fill="none" stroke="rgba(255,255,255,0.25)"/>
+   <ellipse cx="100" cy="100" rx="90" ry="60" fill="none" stroke="rgba(255,255,255,0.25)"/>
+   <ellipse cx="100" cy="100" rx="30" ry="90" fill="none" stroke="rgba(255,255,255,0.25)"/>
+   <ellipse cx="100" cy="100" rx="60" ry="90" fill="none" stroke="rgba(255,255,255,0.25)"/>
+   <path d="M 10 100 Q 100 40 190 100" fill="none" stroke="rgba(255,255,255,0.2)"/>
+   <path d="M 10 100 Q 100 160 190 100" fill="none" stroke="rgba(255,255,255,0.2)"/>
+   <path d="M 100 10 Q 160 100 100 190" fill="none" stroke="rgba(255,255,255,0.2)"/>
+   <path d="M 100 10 Q 40 100 100 190" fill="none" stroke="rgba(255,255,255,0.2)"/>
+   <circle cx="100" cy="100" r="3" fill="rgba(255,255,255,0.5)"/>
+  </g></svg>
+ </div>
+
+ <header class="header">
+  <h1>Актан Чиркешов<span class="role">Junior Fullstack-разработчик · JavaScript</span></h1>
+  <p class="meta">Санкт-Петербург · 2 продукта в продакшене с приёмом оплаты · 100+ тыс. просмотров роликов о своих продуктах · ИИ в ежедневной работе</p>
+ </header>
+
+ <div class="grid">
+
+  <!-- ЛЕВАЯ КОЛОНКА -->
+  <div>
+   <section class="section">
+    <div class="sh"><span class="st">Контакты</span><span class="sn">01</span></div>
+    <ul class="contacts">
+     <li>telegram: @aktiniy1</li>
+     <li>aktancirkesov05@gmail.com</li>
+     <li>+7 921 375-09-73</li>
+     <li><a href="https://github.com/jsuahanaizghsjaka">github.com/jsuahanaizghsjaka</a></li>
+     <li>САНКТ-ПЕТЕРБУРГ</li>
+    </ul>
+   </section>
+
+   <section class="section">
+    <div class="sh"><span class="st">О себе</span><span class="sn">02</span></div>
+    <p class="text">Студент 4 курса Хекслет Колледжа (ИСИП, fullstack). Сам довожу продукты от идеи до релиза: делаю сайт, Telegram-бота, подключаю оплату, деплою и поддерживаю. Два проекта работают с живыми пользователями. Ищу позицию junior-разработчика или стажировку, где смогу расти в команде.</p>
+   </section>
+
+   <section class="section">
+    <div class="sh"><span class="st">Сильные стороны</span><span class="sn">03</span></div>
+    <ul class="list">
+     <li>Довожу до релиза: 4 запущенных проекта, 2 работают сейчас</li>
+     <li>Понимаю продукт и деньги: тарифы, оплата, юнит-экономика (ИП)</li>
+     <li>Быстро учусь новому, в том числе с помощью ИИ</li>
+     <li>Сам продвигаю продукты: 4 канала коротких видео, 100+ тыс. просмотров</li>
+     <li>Совмещаю учёбу, работу и свои проекты</li>
+     <li>Честно оцениваю результат: закрыл VPN, когда не набрал аудиторию</li>
+    </ul>
+   </section>
+  </div>
+
+  <!-- ЦЕНТР -->
+  <div>
+   <section class="section">
+    <div class="sh"><span class="st">Проекты и опыт</span><span class="sn">04</span></div>
+
+    <div class="item">
+     <div class="date">2026 — н. в. · основатель, разработчик</div>
+     <div class="company">Disbit<span class="tag live">работает</span></div>
+     <a class="link" href="https://disbit.ru">disbit.ru</a> · <span class="link">RuStore · Telegram-бот</span>
+     <ul class="list">
+      <li>Сервис для выполнения личных обещаний: расписание, стрики, марафоны из нескольких целей, друзья и совместные обещания, календарь, ачивки, статистика</li>
+      <li>Система штрафов через депозит, подключена оплата</li>
+      <li>Веб-версия, приложение в RuStore и Telegram-бот; серверное хранение с синхронизацией устройств, подтверждение email, экспорт и импорт данных</li>
+      <li>Продвижение: TikTok <a href="https://www.tiktok.com/@disbitpro1">@disbitpro1</a> (лучший ролик 27,2 тыс. просмотров, 3 039 лайков) и YouTube Shorts (37,2 тыс. просмотров и 131 час просмотра за 28 дней, досматривают до 86%)</li>
+     </ul>
+    </div>
+
+    <div class="item">
+     <div class="date">2026 — н. в. · ИП, разработка и продажи</div>
+     <div class="company">UNIT<span class="tag live">работает</span></div>
+     <a class="link" href="https://unitch.site">unitch.site</a>
+     <ul class="list">
+      <li>Сервис закупки товаров у фабрик Китая с доставкой в Россию: для селлеров WB и Ozon, бизнеса и частных клиентов</li>
+      <li>Сайт с калькулятором цены и калькулятором прибыли, личный кабинет заказов, формы заявок, Telegram-бот</li>
+      <li>Прозрачная формула цены: курс ЦБ, карго по весу, комиссия; ответ клиенту за 24 часа</li>
+      <li>Продвижение: TikTok <a href="https://www.tiktok.com/@unit_sng">@unit_sng</a> (лучший ролик 2,6 тыс. просмотров) и YouTube Shorts с разборами цен из Китая (8,6 тыс. просмотров за 28 дней)</li>
+     </ul>
+    </div>
+
+    <div class="item">
+     <div class="date">2026 · основатель, разработчик</div>
+     <div class="company">Khilios VPN<span class="tag closed">закрыт</span></div>
+     <a class="link" href="https://khilios.net">khilios.net</a>
+     <ul class="list">
+      <li>VPN-сервис через Telegram-бота: выдача ключей, бесплатный пробный период, тарифы</li>
+      <li>Больше 10 серверов, локации: Швеция, Германия, Нидерланды, Финляндия; публичная страница статуса узлов</li>
+      <li>Оплата: карты МИР, СБП, Telegram Stars, криптовалюта</li>
+      <li>Закрыт из-за малого числа пользователей</li>
+     </ul>
+    </div>
+
+    <div class="item">
+     <div class="date">2026 · разработчик</div>
+     <div class="company">Aporia<span class="tag pause">на паузе</span></div>
+     <a class="link" href="https://aporiax1.vercel.app">aporiax1.vercel.app</a>
+     <ul class="list">
+      <li>Веб-приложение «ИИ-наставник»: профиль ученика, диагностика уровня, учебный маршрут, задачи с пошаговыми подсказками</li>
+      <li>Демо без регистрации, аккаунты с сохранением сессий; задеплоено на Vercel и работает</li>
+     </ul>
+    </div>
+
+   </section>
+
+   <section class="section">
+    <div class="sh"><span class="st">Образование</span><span class="sn">05</span></div>
+    <div class="date">— 2027 (4 курс, выпуск в июне)</div>
+    <div class="edu-school">Хекслет Колледж, Санкт-Петербург</div>
+    <div class="edu-degree">Информационные системы и программирование (ИСИП), направление fullstack-разработка</div>
+   </section>
+  </div>
+
+  <!-- ПРАВАЯ КОЛОНКА -->
+  <div>
+   <section class="section">
+    <div class="sh"><span class="st">Навыки</span><span class="sn">06</span></div>
+    <div class="skills">
+     <div class="skill">JavaScript</div>
+     <div class="skill">Python</div>
+     <div class="skill">Django</div>
+     <div class="skill">Node.js</div>
+     <div class="skill">HTML / CSS</div>
+     <div class="skill">PostgreSQL / SQL</div>
+     <div class="skill">Веб-приложения</div>
+     <div class="skill">LLM</div>
+     <div class="skill">Промпт-инжиниринг</div>
+     <div class="skill">Telegram-боты</div>
+     <div class="skill">Приём платежей</div>
+     <div class="skill">Git / GitHub</div>
+     <div class="skill">VPS / Linux</div>
+     <div class="skill">Адаптивная вёрстка</div>
+    </div>
+   </section>
+
+   <section class="section">
+    <div class="sh"><span class="st">ИИ-инструменты</span><span class="sn">07</span></div>
+    <div class="skills" style="margin-bottom:12px">
+     <div class="skill">Claude</div>
+     <div class="skill">ChatGPT</div>
+     <div class="skill">Codex</div>
+     <div class="skill">Perplexity</div>
+     <div class="skill">Grok</div>
+     <div class="skill">Qwen</div>
+     <div class="skill">Kimi</div>
+     <div class="skill">Gemini</div>
+     <div class="skill">DeepSeek</div>
+    </div>
+    <ul class="list">
+     <li>ИИ-агенты для кода: прототипы, рефакторинг, поиск ошибок</li>
+     <li>Ресёрч рынка и конкурентов</li>
+     <li>Встраиваю LLM в продукт (Aporia)</li>    </ul>
+   </section>
+
+   <section class="section">
+    <div class="sh"><span class="st">Языки</span><span class="sn">08</span></div>
+    <div class="lang"><span>Русский</span><span>свободно</span></div>
+    <div class="lang"><span>Кыргызский</span><span>B1</span></div>
+    <div class="lang"><span>Тюркские языки</span><span>понимаю, A2</span></div>
+    <div class="lang"><span>Английский</span><span>A2 → цель B2, IELTS 2027</span></div>
+    <div class="lang"><span>Японский</span><span>базовый</span></div>
+   </section>
+  </div>
+
+ </div>
+</main>
+</body>
+</html>

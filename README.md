@@ -34,31 +34,3 @@ index.html   — само резюме (стили внутри файла)
 resume.png   — картинка-превью для README
 README.md    — этот файл
 ```
-
-## Как задеплоить бесплатно
-
-### Вариант 1. GitHub Pages (проще всего)
-
-1. Загрузи `index.html`, `resume.png` и `README.md` в публичный репозиторий `resume`.
-2. Открой **Settings → Pages**.
-3. В **Source** выбери **Deploy from a branch**, в **Branch** выбери `main` и `/ (root)`, нажми **Save**.
-4. Через 1–2 минуты сайт откроется по адресу `https://jsuahanaizghsjaka.github.io/resume/`.
-
-После каждого нового коммита в `main` сайт обновится сам.
-
-### Вариант 2. Vercel
-
-1. Зайди на [vercel.com](https://vercel.com) через GitHub.
-2. **Add New → Project**, выбери репозиторий `resume`.
-3. Framework Preset: **Other**, ничего не меняй, нажми **Deploy**.
-4. Получишь адрес вида `resume-xxx.vercel.app`. Имя можно поменять в **Settings → Domains**.
-
-### Вариант 3. Netlify Drop (без Git)
-
-1. Открой [app.netlify.com/drop](https://app.netlify.com/drop).
-2. Перетащи папку с `index.html`.
-3. Сразу получишь ссылку. Чтобы сайт не удалился через время, зарегистрируйся бесплатно.
-
-## Как обновить резюме
-
-Отредактируй `index.html` (на GitHub: карандаш → правка → **Commit changes**). GitHub Pages и Vercel пересоберут сайт сами.
